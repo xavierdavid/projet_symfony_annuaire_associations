@@ -1,7 +1,7 @@
 <header class="header" data-controller="mobile-menu">
   <section class="section-logo">
     <a href="{{path('app_home')}}" aria-label="Page d'accueil de l'annuaire des associations d'Eure-et-Loir">
-      <img src="../img/logo-annuaire-via28.png" class="logo" alt="Logo de l'annuaire en ligne des associations d'Eure-et-Loir">
+      <img src="{{asset('img/logo-annuaire-via28-transparent.png')}}" class="logo" alt="Logo de l'annuaire en ligne des associations d'Eure-et-Loir">
     </a>
     <p class="site-title" aria-hidden="true">Annuaire <strong>VIA28</strong></p>
   </section>
@@ -14,15 +14,28 @@
       <li><a class="main-nav-link" href="{{path('app_home')}}">Accueil</a></li>
       <li><a class="main-nav-link" href="#">Associations</a></li>
       <li><a class="main-nav-link" href="#">Evènements</a></li>
+      <li><a class="main-nav-link" href="https://via28-asso.fr" target="_blank" rel="noopener">Site VIA28</a></li>
     {% if app.user %}
 
     {% else %}
       <li><a class="btn btn--full" href="#">Connexion</a></li>
-    </ul>
     {% endif %}
+    </ul>
   </nav>
-  <button class="btn-mobile-nav" data-mobile-menu-target="button" data-action="click->mobile-menu#toggle" aria-controls="mobile-menu" aria-label="open menu" aria-expanded="false">
-    <ion-icon class="icon-mobile-nav" name="menu-outline"></ion-icon>
-    <ion-icon class="icon-mobile-nav" name="close-outline"></ion-icon>
+  <button
+      type="button"
+      class="btn-mobile-nav"
+      data-mobile-menu-target="button"
+      data-action="click->mobile-menu#toggle"
+      aria-controls="mobile-menu"
+      aria-label="open menu"
+      aria-expanded="false"
+    >
+    <span data-mobile-menu-target="menuIcon">
+      <twig:Icon name="tabler:menu-2-filled" class="icon-mobile-nav icon-menu" />
+    </span>
+    <span data-mobile-menu-target="closeIcon" class="d-none">
+      <twig:Icon name="tabler:x" class="icon-mobile-nav icon-close" />
+    </span>
   </button>
 </header>

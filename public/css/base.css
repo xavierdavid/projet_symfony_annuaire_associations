@@ -64,6 +64,14 @@ box-shadow-darker: 0 2.4rem 4.8rem rgba(0, 0, 0, 0.15);
 /***                     COLORS                    ***/
 /*****************************************************/
 :root {
+  /* Theme colors */
+  --via-orange: #ED8F0C;
+  --via-vert: #80C240;
+  --via-violet: #8B4195;
+  --via-bleu: #4774A8;
+  --via-gris-fonce: #52606D;
+  --via-gris-clair: #F9F9FB;
+  --via-anthracite: #1F2933;
   /* Main color */
   --color-main: rgb(255, 146, 43);
   --color-main-lighter: #ffa94d;
@@ -156,6 +164,11 @@ body {
 /** Elément Strong **/
 strong {
   font-weight: 500;
+}
+
+/** Affichage non visible **/
+.d-none {
+  display: none !important;
 }
 
 /*****************************************************/
